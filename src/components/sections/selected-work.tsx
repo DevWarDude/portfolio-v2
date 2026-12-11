@@ -87,6 +87,7 @@ function ProjectEntry({
         >
           {projectPath ? (
             <Link
+              prefetch={false}
               href={projectPath}
               className="transition-colors hover:text-signal"
             >
@@ -115,6 +116,7 @@ function ProjectEntry({
 
         {projectPath && details && (
           <Link
+            prefetch={false}
             href={`${projectPath}#${details.anchor}`}
             className="group/action mt-8 inline-flex w-fit items-center gap-5 bg-ink px-5 py-3 text-sm font-medium text-paper transition-colors hover:bg-signal"
           >
@@ -134,6 +136,7 @@ function ProjectEntry({
         <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
           {projectPath && (
             <Link
+              prefetch={false}
               href={projectPath}
               className="border-b border-rule pb-1 text-xs font-medium transition-colors hover:border-signal hover:text-signal"
             >

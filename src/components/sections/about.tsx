@@ -141,6 +141,7 @@ export function About() {
           </div>
 
           <Link
+            prefetch={false}
             href="/projects/wardude-bank-api-v3"
             className="group mt-8 inline-flex items-center gap-5 border-b border-rule pb-2 text-sm font-medium transition-colors hover:border-signal hover:text-signal"
           >

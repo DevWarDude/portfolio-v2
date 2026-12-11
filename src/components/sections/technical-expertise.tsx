@@ -62,6 +62,7 @@ function CapabilityRow({ capability }: { capability: Capability }) {
           <div className="flex flex-wrap gap-x-5 gap-y-3">
             {capability.projects.map((project) => (
               <Link
+                prefetch={false}
                 key={project.href}
                 href={project.href}
                 className="group inline-flex items-center gap-2 border-b border-rule pb-1 text-xs font-medium transition-colors hover:border-signal hover:text-signal"
