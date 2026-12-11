@@ -1,1 +1,90 @@
 @import "tailwindcss";
+
+:root {
+  --paper: #f3f1eb;
+  --ink: #171917;
+  --signal: #b74424;
+  --muted: #62665f;
+  --rule: #d9d6cd;
+  --surface: #eae7df;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-signal: var(--signal);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-surface: var(--surface);
+
+  --font-sans: var(--font-geist);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-instrument-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-geist), Arial, sans-serif;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 5px;
+}
+
+@utility page-container {
+  width: min(100% - 3rem, 1440px);
+  margin-inline: auto;
+
+  @media (width >= 768px) {
+    width: min(100% - 6rem, 1440px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Keyboard navigation */
+:focus-visible {
+  outline: 2px solid #b74424;
+  outline-offset: 4px;
+}
+
+/* Text selection */
+::selection {
+  background-color: #b74424;
+  color: #f3f1eb;
+}
+
+/* Anchor navigation */
+section[id],
+footer[id],
+h2[id] {
+  scroll-margin-top: 2rem;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
