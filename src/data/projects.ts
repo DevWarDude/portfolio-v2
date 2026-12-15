@@ -266,38 +266,42 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "canvasflow",
     project: canvasFlowProject,
+
     overview:
-      "CanvasFlow is a functional MVP of a visual website builder inspired by modern design tools. Its current architecture uses browser-based persistence, with remote project storage and backend integration planned for the next development phase.",
+      "CanvasFlow is a publicly available visual website builder that enables users to create and customize websites through an interactive editing environment. The MVP combines component-based editing, visual customization, responsive previews, and browser-based project persistence.",
+
     principle: {
       firstLine: "Design visually.",
       secondLine: "Think structurally.",
     },
+
     demo: "canvas-studio",
+
     sections: [
-      {
-        title: "Persistence architecture",
-        description:
-          "The current MVP uses browser-based persistence. The next development milestone is introducing remote storage, allowing users to save and retrieve their projects independently of their local browser.",
-      },
       {
         title: "Editor state management",
         description:
-          "A visual editor needs coordinated state across its canvas, layers panel, component library, and properties inspector. Zustand was selected for CanvasFlow's state management architecture.",
+          "Zustand coordinates editor state across the canvas, layers panel, component library, and properties inspector, maintaining consistency between visual interactions and the underlying component structure.",
+      },
+      {
+        title: "Component-based architecture",
+        description:
+          "CanvasFlow organizes website elements into structured component hierarchies, providing a foundation for drag-and-drop editing, element manipulation, and reusable design patterns.",
       },
       {
         title: "Visual customization",
         description:
-          "The project explores how users can manipulate component properties through a visual interface rather than editing source code directly.",
+          "Users can modify component properties through a visual inspector, reducing the need to write source code directly while maintaining control over layout and appearance.",
       },
       {
-        title: "Local persistence",
+        title: "Persistence architecture",
         description:
-          "IndexedDB was selected as the initial persistence strategy for storing editor data in the browser, with the possibility of introducing a remote backend later.",
+          "IndexedDB provides browser-based project persistence, allowing users to retain their work across browser sessions. Remote project storage remains a future development milestone.",
       },
       {
-        title: "Engineering direction",
+        title: "Responsive previews and export",
         description:
-          "The broader project aims to explore component hierarchies, drag-and-drop editing, responsive previews, and more advanced website-building capabilities.",
+          "The editor provides desktop, tablet, and mobile preview controls alongside an HTML export option, bridging the gap between visual design and web implementation.",
       },
     ],
   },

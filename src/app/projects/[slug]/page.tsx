@@ -14,7 +14,6 @@ import { SkipLink } from "@/components/ui/skip-link";
 import { site, socialImage } from "@/data/site";
 import { ProjectGallery } from "@/components/ui/project-gallery";
 
-
 type ProjectPageProps = {
   params: Promise<{
     slug: string;
@@ -143,6 +142,23 @@ async function ProjectContent({ params }: ProjectPageProps) {
         <p className="mt-10 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
           {overview}
         </p>
+        <div className="mt-8 flex flex-wrap gap-4">
+          {project.links
+            .filter((link) => link.href.startsWith("https://"))
+            .map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-4 bg-ink px-6 py-3 text-sm font-medium text-paper transition-colors hover:bg-signal"
+              >
+                {link.label}
+
+                <span aria-hidden="true">↗</span>
+              </a>
+            ))}
+        </div>
       </section>
 
       {/* Technical information */}
@@ -236,7 +252,7 @@ async function ProjectContent({ params }: ProjectPageProps) {
 
       {/* Actual application screenshots */}
 
-<ProjectGallery slug={study.slug} />
+      <ProjectGallery slug={study.slug} />
 
       {/* Interactive engineering exhibits */}
 
