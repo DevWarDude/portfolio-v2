@@ -4,7 +4,7 @@ const statusColors: Record<Status, string> = {
   Published: "bg-emerald-700",
   "In development": "bg-signal",
   "Development project": "bg-muted",
-  "Completed demo": "bg-emerald-700",
+  Completed: "bg-emerald-700",
   "Coming soon": "bg-sky-600",
   "MVP ready": "bg-emerald-700",
 };

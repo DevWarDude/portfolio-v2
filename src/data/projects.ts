@@ -7,7 +7,7 @@ export type ProjectStatus =
   | "Published"
   | "In development"
   | "Development project"
-  | "Completed demo"
+  | "Completed"
   | "Coming soon"
   | "MVP ready";
 
@@ -64,9 +64,9 @@ export const taskApiProject: Project = {
   id: "03",
   title: "WarDude Task API",
   category: "Backend Engineering",
-  status: "In development",
+  status: "Completed",
   description:
-    "A task management REST API exploring database persistence, asynchronous operations, data contracts, validation, and consistent API responses.",
+    "An authenticated task management REST API built with ASP.NET Core and PostgreSQL, featuring user-specific task management, search, filtering, sorting, pagination, and interactive OpenAPI documentation.",
   stack: ["C#", ".NET 10", "ASP.NET Core", "EF Core 10", "PostgreSQL"],
   links: [
     {
@@ -124,7 +124,7 @@ export const designoProject: Project = {
   id: "06",
   title: "Designo",
   category: "Frontend Engineering",
-  status: "Completed demo",
+  status: "Completed",
   description:
     "A responsive creative agency website recreation exploring visual composition, precise layouts, and smooth interactions.",
   stack: ["React", "Tailwind CSS", "GSAP"],

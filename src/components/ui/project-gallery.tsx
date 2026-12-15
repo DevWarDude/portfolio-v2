@@ -5,6 +5,8 @@ import canvasFlowEditor from "@/assets/projects/canvasflow-editor.webp";
 import handymanHome from "@/assets/projects/handyman-home.webp";
 import handymanDashboard from "@/assets/projects/handyman-dashboard.webp";
 import bankApi from "@/assets/projects/bank-api.webp";
+import taskApiScalar from "@/assets/projects/task-api-scalar.webp";
+import taskApiResponse from "@/assets/projects/task-api-response.webp";
 
 type ProjectScreenshot = {
   image: StaticImageData;
@@ -55,6 +57,23 @@ const projectScreenshots: Partial<Record<string, ProjectScreenshot[]>> = {
       description:
         "The ASP.NET Core application demonstrating dependency injection, Entity Framework Core configuration, endpoint registration, and successful account retrieval through its REST API.",
       alt: "WarDude Bank API C# application code and successful HTTP 200 JSON response",
+    },
+  ],
+
+  "wardude-task-api": [
+    {
+      image: taskApiScalar,
+      title: "Interactive API documentation",
+      description:
+        "OpenAPI documentation presented through Scalar, showcasing authenticated task management endpoints, search, filtering, sorting, pagination, and structured response schemas.",
+      alt: "WarDude Task API interactive Scalar documentation",
+    },
+    {
+      image: taskApiResponse,
+      title: "Authenticated API response",
+      description:
+        "A successful authenticated GET request retrieving stored task records from the ASP.NET Core API, demonstrating authentication, database retrieval, and structured JSON responses.",
+      alt: "Scalar API client displaying a successful HTTP 200 response with task records",
     },
   ],
 };
