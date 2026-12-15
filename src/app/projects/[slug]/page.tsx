@@ -121,6 +121,10 @@ async function ProjectContent({ params }: ProjectPageProps) {
 
   const { project, overview, sections, principle, demo } = study;
 
+  const externalLinks = project.links.filter((link) =>
+    link.href.startsWith("https://"),
+  );
+
   return (
     <>
       {/* Project introduction */}
@@ -134,18 +138,16 @@ async function ProjectContent({ params }: ProjectPageProps) {
           / {project.id}
         </div>
 
-        <h1 className="max-w-5xl font-display text-[clamp(3.5rem,9vw,9rem)] leading-[0.9] tracking-tight">
-          {project.title}
+        <h1 className="mt-8 max-w-4xl font-display text-4xl leading-tight md:text-6xl">
           <span className="text-signal">.</span>
         </h1>
 
         <p className="mt-10 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
           {overview}
         </p>
-        <div className="mt-8 flex flex-wrap gap-4">
-          {project.links
-            .filter((link) => link.href.startsWith("https://"))
-            .map((link) => (
+        {externalLinks.length > 0 && (
+          <div className="mt-8 flex flex-wrap gap-4">
+            {externalLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
@@ -158,7 +160,8 @@ async function ProjectContent({ params }: ProjectPageProps) {
                 <span aria-hidden="true">↗</span>
               </a>
             ))}
-        </div>
+          </div>
+        )}
       </section>
 
       {/* Technical information */}

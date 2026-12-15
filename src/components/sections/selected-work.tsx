@@ -82,7 +82,7 @@ function ProjectEntry({
         <h3
           id={`project-${project.id}`}
           className={`mt-5 font-display leading-none tracking-tight ${
-            featured ? "text-5xl md:text-7xl" : "text-4xl md:text-6xl"
+            featured ? "text-4xl md:text-6xl" : "text-3xl md:text-5xl"
           }`}
         >
           {projectPath ? (
@@ -187,7 +187,7 @@ export function SelectedWork() {
       <div className="grid gap-8 py-12 md:grid-cols-2 md:items-end md:py-20">
         <h2
           id="work-title"
-          className="font-display text-[clamp(3.5rem,8vw,8rem)] leading-[0.9] tracking-tight"
+          className="font-display text-[clamp(3rem,5.8vw,6rem)] leading-[0.9] tracking-tight"
         >
           Built to be
           <br />

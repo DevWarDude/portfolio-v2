@@ -24,7 +24,7 @@ function CapabilityRow({ capability }: { capability: Capability }) {
 
         <h3
           id={`capability-${capability.id}`}
-          className="font-display text-4xl leading-none tracking-tight md:text-5xl"
+          className="font-display text-3xl leading-tight tracking-tight md:text-4xl"
         >
           {capability.title}
         </h3>
@@ -106,7 +106,7 @@ export function TechnicalExpertise() {
       <div className="grid gap-8 py-14 md:grid-cols-2 md:items-end md:py-20">
         <h2
           id="expertise-title"
-          className="font-display text-[clamp(3.5rem,8vw,8rem)] leading-[0.9] tracking-tight"
+          className="font-display text-[clamp(3rem,8vw,6rem)] leading-[0.9] tracking-tight"
         >
           Tools are only
           <br />
