@@ -18,12 +18,12 @@ const navigation = [
 
 export function Header() {
   return (
-    <header id="site-header" className="page-container">
+    <header id="home" className="page-container">
       <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-5 border-b border-rule py-5 lg:min-h-24 lg:grid-cols-[auto_1fr_auto] lg:gap-8">
         {/* Brand */}
 
         <a
-          href="#site-header"
+          href="#home"
           aria-label="WarDude homepage"
           className="group flex w-fit items-center gap-3"
         >

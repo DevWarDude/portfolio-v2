@@ -24,10 +24,7 @@ export function Footer() {
             Open to conversations
           </div>
 
-          <h2
-            id="contact-title"
-            className="max-w-6xl font-display text-[clamp(3.5rem,9vw,9rem)] leading-[0.9] tracking-tight"
-          >
+          <h2 id="contact-title" className="py-12 md:py-16 lg:py-24">
             Good work starts
             <br className="hidden md:block" /> with{" "}
             <span className="text-[#ed987d] italic">a conversation.</span>
@@ -99,7 +96,7 @@ export function Footer() {
 
           <div className="sm:text-right">
             <a
-              href="#site-header"
+              href="#home"
               className="group inline-flex items-center gap-3 font-mono text-xs tracking-wider uppercase transition-colors hover:text-[#ed987d]"
             >
               Back to top

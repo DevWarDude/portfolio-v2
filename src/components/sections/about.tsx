@@ -66,14 +66,14 @@ export function About() {
 
       {/* Personal statement */}
 
-      <div className="py-14 md:py-24">
+      <div className="py-10 md:py-16">
         <p className="mb-8 flex items-center gap-3 font-mono text-xs tracking-widest text-muted uppercase">
           <span className="size-2 bg-signal" />A little about me
         </p>
 
         <h2
           id="about-title"
-          className="max-w-6xl font-display text-[clamp(3.5rem,8.5vw,9rem)] leading-[0.9] tracking-tight"
+          className="max-w-6xl font-display text-[clamp(3rem,6.3vw,6.5rem)] leading-[0.9] tracking-tight"
         >
           I care about what
           <br className="hidden md:block" /> happens{" "}

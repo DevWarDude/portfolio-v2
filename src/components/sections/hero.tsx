@@ -13,7 +13,7 @@ export function Hero() {
           <h1
             id="hero-title"
             data-motion="hero"
-            className="font-display text-[clamp(3.75rem,8.5vw,9.5rem)] leading-[0.88] tracking-[-0.04em]"
+            className="font-display text-[clamp(3.25rem,7.2vw,8rem)] leading-[0.88] tracking-[-0.04em]"
           >
             Beyond the
             <br />

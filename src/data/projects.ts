@@ -94,6 +94,10 @@ export const canvasFlowProject: Project = {
   ],
   links: [
     {
+      label: "Launch CanvasFlow",
+      href: "https://fox-canvasflow.vercel.app",
+    },
+    {
       label: "Explore case study",
       href: "/projects/canvasflow",
     },
@@ -164,6 +168,48 @@ export type CaseStudy = {
 };
 
 export const caseStudies: CaseStudy[] = [
+  {
+    slug: "canvasflow",
+    project: canvasFlowProject,
+
+    overview:
+      "CanvasFlow is a publicly available visual website builder that enables users to create and customize websites through an interactive editing environment. The MVP combines component-based editing, visual customization, responsive previews, and browser-based project persistence.",
+
+    principle: {
+      firstLine: "Design visually.",
+      secondLine: "Think structurally.",
+    },
+
+    demo: "canvas-studio",
+
+    sections: [
+      {
+        title: "Editor state management",
+        description:
+          "Zustand coordinates editor state across the canvas, layers panel, component library, and properties inspector, maintaining consistency between visual interactions and the underlying component structure.",
+      },
+      {
+        title: "Component-based architecture",
+        description:
+          "CanvasFlow organizes website elements into structured component hierarchies, providing a foundation for drag-and-drop editing, element manipulation, and reusable design patterns.",
+      },
+      {
+        title: "Visual customization",
+        description:
+          "Users can modify component properties through a visual inspector, reducing the need to write source code directly while maintaining control over layout and appearance.",
+      },
+      {
+        title: "Persistence architecture",
+        description:
+          "IndexedDB provides browser-based project persistence, allowing users to retain their work across browser sessions. Remote project storage remains a future development milestone.",
+      },
+      {
+        title: "Responsive previews and export",
+        description:
+          "The editor provides desktop, tablet, and mobile preview controls alongside an HTML export option, bridging the gap between visual design and web implementation.",
+      },
+    ],
+  },
   {
     slug: "wardude-bank-api-v3",
     project: featuredProject,
@@ -260,48 +306,6 @@ export const caseStudies: CaseStudy[] = [
         title: "Beyond CRUD",
         description:
           "Future development will focus on centralized exception handling, authentication, authorization, complete validation, and automated testing.",
-      },
-    ],
-  },
-  {
-    slug: "canvasflow",
-    project: canvasFlowProject,
-
-    overview:
-      "CanvasFlow is a publicly available visual website builder that enables users to create and customize websites through an interactive editing environment. The MVP combines component-based editing, visual customization, responsive previews, and browser-based project persistence.",
-
-    principle: {
-      firstLine: "Design visually.",
-      secondLine: "Think structurally.",
-    },
-
-    demo: "canvas-studio",
-
-    sections: [
-      {
-        title: "Editor state management",
-        description:
-          "Zustand coordinates editor state across the canvas, layers panel, component library, and properties inspector, maintaining consistency between visual interactions and the underlying component structure.",
-      },
-      {
-        title: "Component-based architecture",
-        description:
-          "CanvasFlow organizes website elements into structured component hierarchies, providing a foundation for drag-and-drop editing, element manipulation, and reusable design patterns.",
-      },
-      {
-        title: "Visual customization",
-        description:
-          "Users can modify component properties through a visual inspector, reducing the need to write source code directly while maintaining control over layout and appearance.",
-      },
-      {
-        title: "Persistence architecture",
-        description:
-          "IndexedDB provides browser-based project persistence, allowing users to retain their work across browser sessions. Remote project storage remains a future development milestone.",
-      },
-      {
-        title: "Responsive previews and export",
-        description:
-          "The editor provides desktop, tablet, and mobile preview controls alongside an HTML export option, bridging the gap between visual design and web implementation.",
       },
     ],
   },
