@@ -4,9 +4,11 @@ import canvasFlowDashboard from "@/assets/projects/canvasflow-dashboard.webp";
 import canvasFlowEditor from "@/assets/projects/canvasflow-editor.webp";
 import handymanHome from "@/assets/projects/handyman-home.webp";
 import handymanDashboard from "@/assets/projects/handyman-dashboard.webp";
-import bankApi from "@/assets/projects/bank-api.webp";
 import taskApiScalar from "@/assets/projects/task-api-scalar.webp";
 import taskApiResponse from "@/assets/projects/task-api-response.webp";
+import devkitDashboard from "@/assets/projects/devkit-dashboard.webp";
+import devkitJsonFormatter from "@/assets/projects/devkit-json-formatter.webp";
+import devkitCssPlayground from "@/assets/projects/devkit-css-playground.webp";
 
 type ProjectScreenshot = {
   image: StaticImageData;
@@ -16,6 +18,30 @@ type ProjectScreenshot = {
 };
 
 const projectScreenshots: Partial<Record<string, ProjectScreenshot[]>> = {
+  devkit: [
+    {
+      image: devkitDashboard,
+      title: "Developer workspace",
+      description:
+        "A centralized workspace bringing together 12 privacy-focused developer utilities, with categorized navigation, quick search, favorites, and recently opened tools.",
+      alt: "DevKit dark-themed developer workspace dashboard",
+    },
+    {
+      image: devkitJsonFormatter,
+      title: "Structured data processing",
+      description:
+        "An interactive JSON utility supporting formatting, minification, validation, configurable indentation, and local browser-based processing.",
+      alt: "DevKit JSON Formatter displaying raw input and formatted JSON output",
+    },
+    {
+      image: devkitCssPlayground,
+      title: "Interactive CSS playground",
+      description:
+        "A visual experimentation environment with configurable CSS properties, real-time previews, and generated CSS ready for use in external projects.",
+      alt: "DevKit CSS Playground showing property controls, gradient preview, and generated CSS",
+    },
+  ],
+
   canvasflow: [
     {
       image: canvasFlowDashboard,
@@ -47,16 +73,6 @@ const projectScreenshots: Partial<Record<string, ProjectScreenshot[]>> = {
       description:
         "A dedicated provider dashboard presenting service request activity, accepted requests, completed work, and notification indicators.",
       alt: "Handyman provider dashboard showing service request statistics",
-    },
-  ],
-
-  "wardude-bank-api-v3": [
-    {
-      image: bankApi,
-      title: "Backend architecture and API response",
-      description:
-        "The ASP.NET Core application demonstrating dependency injection, Entity Framework Core configuration, endpoint registration, and successful account retrieval through its REST API.",
-      alt: "WarDude Bank API C# application code and successful HTTP 200 JSON response",
     },
   ],
 

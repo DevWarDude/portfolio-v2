@@ -142,10 +142,10 @@ export function About() {
 
           <Link
             prefetch={false}
-            href="/projects/wardude-bank-api-v3"
+            href="/projects/wardude-task-api"
             className="group mt-8 inline-flex items-center gap-5 border-b border-rule pb-2 text-sm font-medium transition-colors hover:border-signal hover:text-signal"
           >
-            Explore my banking API
+            Explore my Task API
             <span
               aria-hidden="true"
               className="transition-transform group-hover:translate-x-1"

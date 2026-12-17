@@ -21,21 +21,41 @@ export type Project = {
   links: ProjectLink[];
 };
 
-export const featuredProject: Project = {
-  id: "01",
-  title: "WarDude Bank API V3",
-  category: "Backend Engineering",
+export const devKitProject: Project = {
+  id: "07",
+  title: "DevKit",
+  category: "Frontend Engineering / Developer Tools",
   status: "Published",
+
   description:
-    "A banking API focused on reliable account transfers, atomic transactions, concurrency handling, and automated testing.",
-  stack: ["C#", ".NET 10", "ASP.NET Core", "EF Core", "PostgreSQL", "xUnit"],
+    "A privacy-focused developer workspace featuring 12 integrated utilities, local browser computation, keyboard-driven navigation, and a responsive interface.",
+
+  stack: [
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "shadcn/ui",
+    "Zustand",
+    "Monaco Editor",
+    "Web Workers",
+    "Web Crypto API",
+    "Vitest",
+    "Playwright",
+  ],
+
   links: [
     {
+      label: "Launch DevKit",
+      href: "https://devkit.wardude.workers.dev",
+    },
+    {
       label: "Source code",
-      href: "https://github.com/DevWarDude/WarDudeBankApiV3",
+      href: "https://github.com/DevWarDude/devkit",
     },
   ],
 };
+
+export const featuredProject = devKitProject;
 
 export const handymanProject: Project = {
   id: "02",
@@ -157,10 +177,10 @@ export type CaseStudy = {
   };
   demo?:
     | "request-lifecycle"
-    | "transaction-lab"
     | "task-api-playground"
     | "canvas-studio"
-    | "analytics-lab";
+    | "analytics-lab"
+    | "devkit-lab";
   sections: {
     title: string;
     description: string;
@@ -168,6 +188,58 @@ export type CaseStudy = {
 };
 
 export const caseStudies: CaseStudy[] = [
+  {
+    slug: "devkit",
+    project: devKitProject,
+
+    overview:
+      "DevKit is a publicly deployed, privacy-focused developer workspace that brings 12 everyday development utilities into a single application. Its local-first architecture enables developers to format, transform, generate, and debug data directly in their browsers without requiring an account.",
+
+    principle: {
+      firstLine: "Your browser.",
+      secondLine: "Your data.",
+    },
+
+    demo: "devkit-lab",
+
+    sections: [
+      {
+        title: "Privacy-first architecture",
+        description:
+          "Utility operations execute directly on the user's device without sending tool inputs to an application backend, reducing unnecessary data exposure.",
+      },
+      {
+        title: "Extensible tool architecture",
+        description:
+          "A centralized tool registry organizes independent utilities into a cohesive workspace, allowing new tools to be introduced without restructuring the entire application.",
+      },
+      {
+        title: "Browser-based computation",
+        description:
+          "Web Workers isolate regular expression evaluation from the main interface thread, while the native Web Crypto API supports hashing and UUID generation.",
+      },
+      {
+        title: "Performance engineering",
+        description:
+          "Deferred Monaco Editor initialization and route-level code splitting help reduce initial loading costs while providing advanced editing capabilities when needed.",
+      },
+      {
+        title: "Workspace state management",
+        description:
+          "Zustand coordinates workspace preferences, favorite utilities, recently opened tools, and other shared application state.",
+      },
+      {
+        title: "Developer experience",
+        description:
+          "Keyboard-driven navigation, quick search, responsive layouts, and consistent utility interfaces help developers complete everyday tasks efficiently.",
+      },
+      {
+        title: "Automated testing",
+        description:
+          "Vitest and Playwright support automated verification of utility logic and browser interactions.",
+      },
+    ],
+  },
   {
     slug: "canvasflow",
     project: canvasFlowProject,
@@ -207,34 +279,6 @@ export const caseStudies: CaseStudy[] = [
         title: "Responsive previews and export",
         description:
           "The editor provides desktop, tablet, and mobile preview controls alongside an HTML export option, bridging the gap between visual design and web implementation.",
-      },
-    ],
-  },
-  {
-    slug: "wardude-bank-api-v3",
-    project: featuredProject,
-    overview:
-      "A banking REST API built to explore transaction reliability, data consistency, concurrent operations, and automated testing.",
-    principle: {
-      firstLine: "Move money.",
-      secondLine: "Preserve integrity.",
-    },
-    demo: "transaction-lab",
-    sections: [
-      {
-        title: "Transaction integrity",
-        description:
-          "A financial transfer should either complete entirely or leave both accounts unchanged. Partial transfers are unacceptable.",
-      },
-      {
-        title: "Concurrency",
-        description:
-          "Simultaneous account operations introduce challenges around shared state, balance consistency, and transaction isolation.",
-      },
-      {
-        title: "Reliability",
-        description:
-          "Financial systems require predictable behaviour, meaningful error handling, and automated verification of critical operations.",
       },
     ],
   },

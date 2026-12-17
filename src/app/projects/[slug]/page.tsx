@@ -5,7 +5,6 @@ import { Suspense } from "react";
 
 import { caseStudies, getCaseStudy } from "@/data/projects";
 import { RequestLifecycle } from "@/components/exhibits/request-lifecycle";
-import { TransactionLab } from "@/components/exhibits/transaction-lab";
 import { ProjectStatus } from "@/components/ui/project-status";
 import { TaskApiPlayground } from "@/components/exhibits/task-api-playground";
 import { CanvasStudio } from "@/components/exhibits/canvas-studio";
@@ -13,6 +12,7 @@ import { AnalyticsLab } from "@/components/exhibits/analytics-lab";
 import { SkipLink } from "@/components/ui/skip-link";
 import { site, socialImage } from "@/data/site";
 import { ProjectGallery } from "@/components/ui/project-gallery";
+import { DevKitLab } from "@/components/exhibits/devkit-lab";
 
 type ProjectPageProps = {
   params: Promise<{
@@ -256,14 +256,12 @@ async function ProjectContent({ params }: ProjectPageProps) {
       </section>
 
       {/* Actual application screenshots */}
-
       <ProjectGallery slug={study.slug} />
+      {demo === "devkit-lab" && <DevKitLab />}
 
       {/* Interactive engineering exhibits */}
 
       {demo === "request-lifecycle" && <RequestLifecycle />}
-
-      {demo === "transaction-lab" && <TransactionLab />}
 
       {demo === "task-api-playground" && <TaskApiPlayground />}
 

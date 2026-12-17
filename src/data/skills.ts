@@ -15,7 +15,7 @@ export const capabilities: Capability[] = [
     id: "01",
     title: "Interface engineering",
     description:
-      "Building responsive, accessible, and interactive interfaces with attention to visual consistency and user experience.",
+      "Building responsive, accessible, and interactive interfaces with attention to visual consistency, performance, and user experience.",
     technologies: [
       "JavaScript",
       "TypeScript",
@@ -26,6 +26,10 @@ export const capabilities: Capability[] = [
       "GSAP",
     ],
     projects: [
+      {
+        title: "DevKit",
+        href: "/projects/devkit",
+      },
       {
         title: "CanvasFlow",
         href: "/projects/canvasflow",
@@ -40,15 +44,21 @@ export const capabilities: Capability[] = [
     id: "02",
     title: "Application architecture",
     description:
-      "Organizing application state, reusable components, data flows, and responsibilities into maintainable frontend systems.",
+      "Organizing application state, reusable components, browser computation, and data flows into maintainable frontend systems.",
     technologies: [
       "Zustand",
       "TanStack Query",
       "Redux",
       "Component Architecture",
       "State Management",
+      "Web Workers",
+      "Browser APIs",
     ],
     projects: [
+      {
+        title: "DevKit",
+        href: "/projects/devkit",
+      },
       {
         title: "CanvasFlow",
         href: "/projects/canvasflow",
@@ -59,7 +69,7 @@ export const capabilities: Capability[] = [
     id: "03",
     title: "Backend engineering",
     description:
-      "Developing my understanding of API design, server-side business logic, asynchronous operations, and application architecture.",
+      "Building REST APIs with authentication, server-side business logic, asynchronous operations, and structured application architecture.",
     technologies: [
       "C#",
       ".NET",
@@ -67,16 +77,17 @@ export const capabilities: Capability[] = [
       "Minimal APIs",
       "REST APIs",
       "Entity Framework Core",
+      "ASP.NET Core Identity",
     ],
     focus: true,
     projects: [
       {
-        title: "WarDude Bank API V3",
-        href: "/projects/wardude-bank-api-v3",
-      },
-      {
         title: "WarDude Task API",
         href: "/projects/wardude-task-api",
+      },
+      {
+        title: "Oryndiq",
+        href: "/projects/oryndiq",
       },
     ],
   },
@@ -91,15 +102,20 @@ export const capabilities: Capability[] = [
       "Supabase",
       "IndexedDB",
       "Database Migrations",
+      "Entity Framework Core",
     ],
     projects: [
+      {
+        title: "WarDude Task API",
+        href: "/projects/wardude-task-api",
+      },
       {
         title: "CanvasFlow",
         href: "/projects/canvasflow",
       },
       {
-        title: "WarDude Task API",
-        href: "/projects/wardude-task-api",
+        title: "Oryndiq",
+        href: "/projects/oryndiq",
       },
     ],
   },
@@ -107,23 +123,29 @@ export const capabilities: Capability[] = [
     id: "05",
     title: "Security & reliability",
     description:
-      "Applying validation, authorization boundaries, database transactions, and testing to improve application reliability.",
+      "Applying input validation, authentication, authorization boundaries, privacy-focused processing, and automated testing to improve application reliability.",
     technologies: [
       "Zod",
       "Row-Level Security",
       "Role-Based Access",
-      "Atomic Transactions",
-      "Concurrency",
+      "Rate Limiting",
+      "Web Crypto API",
       "xUnit",
+      "Vitest",
+      "Playwright",
     ],
     projects: [
       {
-        title: "Handyman Marketplace",
-        href: "/projects/handyman-marketplace",
+        title: "DevKit",
+        href: "/projects/devkit",
       },
       {
-        title: "WarDude Bank API V3",
-        href: "/projects/wardude-bank-api-v3",
+        title: "WarDude Task API",
+        href: "/projects/wardude-task-api",
+      },
+      {
+        title: "Handyman Marketplace",
+        href: "/projects/handyman-marketplace",
       },
     ],
   },
@@ -136,6 +158,9 @@ export const developmentTools = [
   "Linux",
   "VS Code",
   "Swagger",
+  "Scalar",
+  "OpenAPI",
   "Vercel",
+  "Cloudflare",
   "Figma",
 ];

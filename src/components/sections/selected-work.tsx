@@ -43,6 +43,8 @@ function ProjectEntry({
 
   const isUpcoming = project.status === "Coming soon";
 
+  const hasPreview = Boolean(exhibit);
+
   const externalLinks = project.links.filter(
     (link) =>
       link.href.startsWith("https://") || link.href.startsWith("http://"),
@@ -51,11 +53,7 @@ function ProjectEntry({
   return (
     <article
       aria-labelledby={`project-${project.id}`}
-      className={`group grid gap-6 border-b border-rule py-10 md:py-14 ${
-        featured
-          ? "lg:grid-cols-[64px_minmax(0,1fr)_minmax(0,1fr)]"
-          : "lg:grid-cols-[64px_minmax(0,1fr)_minmax(0,0.75fr)]"
-      } lg:gap-10`}
+      className="group grid gap-6 border-b border-rule py-10 md:py-14 lg:grid-cols-[64px_minmax(0,1fr)_minmax(0,0.75fr)] lg:gap-10"
     >
       {/* Project reference */}
 
@@ -70,7 +68,11 @@ function ProjectEntry({
 
       {/* Project information */}
 
-      <div className="flex min-w-0 flex-col justify-center">
+      <div
+        className={`flex min-w-0 flex-col justify-center ${
+          !hasPreview ? "lg:col-span-2" : ""
+        }`}
+      >
         <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
           <span className="font-mono text-[11px] tracking-wider text-muted uppercase">
             {project.category}
@@ -158,7 +160,9 @@ function ProjectEntry({
         </div>
       </div>
 
-      {/* Project-specific illustration */}
+      {/* Project-specific preview */}
+
+      {/* Project-specific preview */}
 
       {exhibit && <ExhibitPreview exhibit={exhibit} reference={project.id} />}
     </article>
@@ -207,7 +211,7 @@ export function SelectedWork() {
           <div className="mt-6 flex items-center gap-3 font-mono text-[11px] tracking-wider text-muted uppercase">
             <span className="size-2 bg-signal" />
 
-            <span>{total} projects / Interactive exhibits</span>
+            <span>{total} projects / Exhibits & showcases</span>
           </div>
         </div>
       </div>

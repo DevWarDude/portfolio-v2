@@ -10,11 +10,6 @@ export const exhibitDetails: Record<
     anchor: string;
   }
 > = {
-  "transaction-lab": {
-    title: "Transaction anatomy",
-    action: "Try transaction lab",
-    anchor: "transaction-lab-title",
-  },
   "request-lifecycle": {
     title: "Request lifecycle",
     action: "Try request simulator",
@@ -35,37 +30,61 @@ export const exhibitDetails: Record<
     action: "Explore analytics prototype",
     anchor: "analytics-lab-title",
   },
+  "devkit-lab": {
+    title: "Browser utility workspace",
+    action: "Try utility lab",
+    anchor: "devkit-lab",
+  },
 };
 
-function TransactionPreview() {
+function DevKitPreview() {
   return (
     <div className="w-full">
-      <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3">
-        <div className="border border-paper/20 p-3 sm:p-5">
-          <p className="font-mono text-[10px] text-paper/50">ACCOUNT A</p>
+      <div className="flex flex-wrap gap-2 font-mono text-[10px]">
+        <span className="border border-[#ed987d] bg-[#ed987d]/10 px-3 py-2 text-[#ed987d]">
+          JSON
+        </span>
 
-          <p className="mt-3 font-mono text-base sm:text-2xl">−2,500</p>
+        <span className="border border-paper/20 px-3 py-2 text-paper/50">
+          UUID
+        </span>
+
+        <span className="border border-paper/20 px-3 py-2 text-paper/50">
+          SHA-256
+        </span>
+      </div>
+
+      <div className="mt-5 grid gap-px bg-paper/20 sm:grid-cols-2">
+        <div className="min-w-0 bg-ink p-3">
+          <p className="font-mono text-[10px] text-paper/50 uppercase">
+            01 / Input
+          </p>
+
+          <pre className="mt-4 font-mono text-[11px] leading-relaxed wrap-anywhere whitespace-pre-wrap text-paper/70">
+            {'{"tool":"JSON","local":true}'}
+          </pre>
         </div>
 
-        <span className="text-[#ed987d]">→</span>
+        <div className="min-w-0 bg-ink p-3">
+          <p className="font-mono text-[10px] text-paper/50 uppercase">
+            02 / Output
+          </p>
 
-        <div className="border border-paper/20 p-3 sm:p-5">
-          <p className="font-mono text-[10px] text-paper/50">ACCOUNT B</p>
-
-          <p className="mt-3 font-mono text-base sm:text-2xl">+2,500</p>
+          <pre className="mt-4 font-mono text-[11px] leading-relaxed wrap-anywhere whitespace-pre-wrap text-emerald-300">
+            {'{\n  "tool": "JSON",\n  "local": true\n}'}
+          </pre>
         </div>
       </div>
 
-      <div className="mx-auto h-6 w-px bg-paper/30" />
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-paper/20 pt-4">
+        <span className="flex items-center gap-2 font-mono text-[10px] text-emerald-300">
+          <span className="size-1.5 rounded-full bg-emerald-300" />
+          Valid JSON
+        </span>
 
-      <div className="border border-paper/20 p-4 text-center">
-        <p className="font-display text-3xl text-[#ed987d] italic">
-          All or nothing.
-        </p>
-
-        <p className="mt-2 font-mono text-[10px] text-paper/50">
-          COMMIT / ROLLBACK
-        </p>
+        <span className="font-mono text-[10px] text-paper/50">
+          Local execution
+        </span>
       </div>
     </div>
   );
@@ -191,8 +210,8 @@ function AnalyticsPreview() {
 
 function PreviewContent({ exhibit }: { exhibit: Exhibit }) {
   switch (exhibit) {
-    case "transaction-lab":
-      return <TransactionPreview />;
+    case "devkit-lab":
+      return <DevKitPreview />;
 
     case "request-lifecycle":
       return <RequestPreview />;
