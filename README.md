@@ -28,26 +28,26 @@ functional playgrounds, and interactive demonstrations.
 
 ## Selected Projects
 
-| Project | Description | Status |
-| --- | --- | --- |
-| [DevKit](https://devkit.wardude.workers.dev) | Privacy-focused developer workspace featuring 12 browser-based utilities, local computation, and keyboard-driven navigation | Published |
-| Handyman Marketplace | Two-sided service marketplace connecting customers and local professionals through structured service workflows | In development |
-| WarDude Task API | Authenticated task management REST API built with ASP.NET Core, Entity Framework Core, and PostgreSQL | Completed |
-| [CanvasFlow](https://fox-canvasflow.vercel.app) | Visual website builder with component editing, responsive previews, local persistence, and HTML export | Live MVP |
-| Oryndiq | Website analytics SaaS platform built around ASP.NET Core and PostgreSQL | In development |
+| Project              | Description                                                                                                                 | Status         | Links                                                                                                                         |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| DevKit               | Privacy-focused developer workspace featuring 12 browser-based utilities, local computation, and keyboard-driven navigation | Published      | [Live](https://devkit.wardude.workers.dev) · [Source](https://github.com/DevWarDude/devkit)                                   |
+| Handyman Marketplace | Two-sided service marketplace connecting customers and local professionals through structured service workflows             | In development | [Case Study](https://wardude.vercel.app/projects/handyman-marketplace)                                                        |
+| WarDude Task API     | Authenticated task management REST API built with ASP.NET Core, Entity Framework Core, and PostgreSQL                       | Completed      | [Source](https://github.com/DevWarDude/wardude-task-api) · [Case Study](https://wardude.vercel.app/projects/wardude-task-api) |
+| CanvasFlow           | Visual website builder with component editing, responsive previews, local persistence, and HTML export                      | Live MVP       | [Live](https://fox-canvasflow.vercel.app) · [Source](https://github.com/DevWarDude/canvasflow)                                |
+| Oryndiq              | Website analytics SaaS platform built around ASP.NET Core and PostgreSQL                                                    | In development | [Case Study](https://wardude.vercel.app/projects/oryndiq)                                                                     |
 
 ## Interactive Engineering Exhibits
 
 The portfolio includes interactive environments that demonstrate
 the engineering concepts behind each project.
 
-| Exhibit | Project | Functionality |
-| --- | --- | --- |
-| Utility Lab | DevKit | Functional JSON formatting, validation, minification, UUID generation, and SHA-256 hashing |
-| Request Simulator | Handyman Marketplace | Service request lifecycle and state transitions |
-| API Playground | WarDude Task API | REST API request and response simulation |
-| Visual Studio | CanvasFlow | Interactive visual component editing demonstration |
-| Analytics Lab | Oryndiq | Data transformation, filtering, and visualization prototype |
+| Exhibit           | Project              | Functionality                                                                              |
+| ----------------- | -------------------- | ------------------------------------------------------------------------------------------ |
+| Utility Lab       | DevKit               | Functional JSON formatting, validation, minification, UUID generation, and SHA-256 hashing |
+| Request Simulator | Handyman Marketplace | Service request lifecycle and state transitions                                            |
+| API Playground    | WarDude Task API     | REST API request and response simulation                                                   |
+| Visual Studio     | CanvasFlow           | Interactive visual component editing demonstration                                         |
+| Analytics Lab     | Oryndiq              | Data transformation, filtering, and visualization prototype                                |
 
 The DevKit Utility Lab performs real computations directly in the browser
 using native JavaScript and browser APIs.
@@ -60,12 +60,12 @@ They do not connect to the underlying project APIs or production databases.
 During a previous Google PageSpeed Insights laboratory audit,
 the deployed portfolio homepage achieved the following scores:
 
-| Category | Mobile | Desktop |
-| --- | --- | --- |
-| Performance | 100 | 100 |
-| Accessibility | 100 | 100 |
-| Best Practices | 100 | 100 |
-| SEO | 100 | 100 |
+| Category       | Mobile | Desktop |
+| -------------- | ------ | ------- |
+| Performance    | 100    | 100     |
+| Accessibility  | 100    | 100     |
+| Best Practices | 100    | 100     |
+| SEO            | 100    | 100     |
 
 These scores represent laboratory measurements at the time of testing.
 They predate the latest portfolio updates and do not represent continuous

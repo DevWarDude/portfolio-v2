@@ -90,6 +90,10 @@ export const taskApiProject: Project = {
   stack: ["C#", ".NET 10", "ASP.NET Core", "EF Core 10", "PostgreSQL"],
   links: [
     {
+      label: "Source code",
+      href: "https://github.com/DevWarDude/wardude-task-api",
+    },
+    {
       label: "Explore case study",
       href: "/projects/wardude-task-api",
     },
@@ -116,6 +120,10 @@ export const canvasFlowProject: Project = {
     {
       label: "Launch CanvasFlow",
       href: "https://fox-canvasflow.vercel.app",
+    },
+    {
+      label: "Source code",
+      href: "https://github.com/DevWarDude/canvasflow",
     },
     {
       label: "Explore case study",
